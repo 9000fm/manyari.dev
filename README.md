@@ -1,32 +1,51 @@
 # manyari.dev
 
-Personal portfolio for Flavio Manyari, web designer and developer.
-Live at https://manyari.dev.
+Personal portfolio for Flavio Manyari, web developer and designer.
+Live at [manyari.dev](https://manyari.dev).
 
-## Stack
+## Stack and structure
 
-- Next.js 16 (App Router, Turbopack)
-- React 19, TypeScript 5
-- Tailwind CSS v4, used for the base reset only. Pages are inline-styled and ship their CSS as template strings.
-- No animation or 3D libraries. The globe is hand-written WebGL.
-
-## Layout
-
-- `src/content.ts` holds all site content. `src/content.es.ts` is the Spanish mirror.
-- `src/app/page.tsx` is the site.
-- `src/app/_brutalist/` holds the shared sections, CSS, and client islands: globe, mobile nav, hover previews.
+- Next.js 16, React 19 and TypeScript.
+- `src/content.ts` and `src/content.es.ts`: English content and Spanish translations.
+- `src/app/page.tsx` and `portfolio.css`: the portfolio page and layout.
+- `src/app/_brutalist/`: shared sections, language controls, WebGL globe and device previews.
+- `src/app/_cv/`: CV content and print layouts. Shared skills live in `cvSkills.ts`.
+- Tailwind CSS provides the reset; page styles use CSS files and component style blocks.
+- Project media is loaded when its preview opens, with static posters for reduced motion.
+- `src/app/api/language/route.ts`: initial language selection endpoint.
 
 ## Development
 
-```bash
-npm install
-npm run dev    # localhost:3000
-npm run build  # production build
-npm run lint   # ESLint
+```sh
+npm ci
+npm run dev -- -p 4444
+npm run lint
+npm run build
 ```
+
+Open `http://localhost:4444` for local review. Builds and previews require Node.js and the dependencies in the lockfile.
+
+## CV PDFs
+
+```sh
+node scripts/cv-pdf.mjs
+```
+
+Generates the published English and Spanish ATS PDFs in `public/` from the React CV components. The script renders locally without a running Next.js server and checks that each PDF fits one A4 page before replacing files. It requires the Playwright Chromium installation (`npx playwright-core install chromium`), or `CV_CHROMIUM_PATH` pointing to a compatible installed browser.
+
+- English: `Flavio-Manyari-CV-ATS.pdf`
+- Spanish: `Flavio-Manyari-CV-ATS-ES.pdf`
+- `--editorial` also generates the optional two-column layouts for local review.
+- `--png <directory>` writes review images outside the public asset directory.
+
+## Project media
+
+`scripts/assets.mjs`, `scripts/assets.config.mjs` and `scripts/plate.py` provide the capture and plate pipeline. Run `npm run assets` for supported commands. Requires Playwright Chromium, ffmpeg and Python dependencies from `scripts/requirements.txt`.
+
+`public/plates/` contains monochrome project images. `public/previews/` and `public/previews/phone/` contain desktop and mobile recordings and posters. Device artwork attribution is in `public/devices/CREDITS.txt`.
+
+Local labs, capture review sheets, private notes and credentials do not belong in the public repository. Keep the font files in `src/app/_fonts/`: the social image generator uses them.
 
 ## Deployment
 
-- Host: Vercel, auto-deploys on push to `main`
-- Domain: manyari.dev
-- Repo: github.com/9000fm/manyari.dev
+Vercel deploys `main` to `manyari.dev`. Review locally before publishing.

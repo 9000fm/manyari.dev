@@ -20,43 +20,43 @@ const PROJECT_COPY: Record<(typeof PROJECT_ORDER)[number], CvProjectCopy> = {
   digeart: {
     role: { en: "Independent web application", es: "Aplicación web independiente" },
     blurb: {
-      en: "Developed a music discovery platform using Next.js, Supabase and the YouTube API, automating catalog updates across selected channels. Implemented an integrated player and user-created playlists.",
-      es: "Desarrollo de una plataforma de descubrimiento musical con Next.js, Supabase y la API de YouTube, automatizando la actualización del catálogo a partir de canales seleccionados. Implementación de un reproductor integrado y playlists creadas por usuarios.",
+      en: "Music discovery platform built with Next.js, Supabase and the YouTube API. Catalog of 70,000+ tracks, sets and samples from 200+ approved channels, with automated updates, an integrated player and user-created playlists.",
+      es: "Plataforma de descubrimiento musical desarrollada con Next.js, Supabase y la API de YouTube. Catálogo de más de 70.000 pistas, sets y samples de 200+ canales aprobados, con actualización automatizada, reproductor integrado y playlists de usuarios.",
     },
   },
   tonydecay: {
     role: { en: "E-commerce and visual identity", es: "E-commerce e identidad visual" },
     blurb: {
-      en: "Designed and developed an artist's visual identity and e-commerce platform featuring 15 art prints, with integrated payments and a custom dashboard for managing sales and shipments.",
-      es: "Diseño y desarrollo de la identidad visual y plataforma e-commerce de un artista, con una colección de 15 impresiones artísticas, integración de pagos y un panel personalizado para gestionar ventas y envíos.",
+      en: "Designed the artist's visual identity and developed an online store with Next.js, Supabase and PayPal payment integration. Built a custom dashboard for managing orders and shipments.",
+      es: "Diseño de identidad visual y desarrollo de la tienda online del artista con Next.js, Supabase e integración de pagos PayPal. Panel personalizado para gestionar pedidos y envíos.",
     },
   },
   civiclick: {
     role: { en: "Frontend prototyping", es: "Prototipado frontend" },
     blurb: {
-      en: "Responsive landing page design and frontend prototyping for a civic engagement SaaS platform. Developed in HTML, CSS, and JavaScript for Design In DC.",
-      es: "Diseño de landing page y prototipado frontend para una plataforma SaaS de participación ciudadana. Desarrollado con HTML, CSS y JavaScript para Design In DC.",
+      en: "Responsive design and frontend prototype development for a civic engagement SaaS platform, using HTML, CSS and JavaScript for Design In DC.",
+      es: "Diseño responsive y desarrollo de un prototipo frontend para una plataforma SaaS de participación ciudadana, con HTML, CSS y JavaScript para Design In DC.",
     },
   },
   silverback: {
     role: { en: "Shopify e-commerce", es: "E-commerce en Shopify" },
     blurb: {
-      en: "E-commerce design and development for a martial arts apparel brand, with custom Shopify layouts and responsive navigation.",
-      es: "Diseño y desarrollo e-commerce para una marca de ropa de artes marciales, con secciones personalizadas en Shopify y navegación responsive.",
+      en: "Designed and developed a Shopify storefront for a martial arts apparel brand. Created custom layouts with Liquid, CSS and JavaScript and improved responsive navigation.",
+      es: "Diseño y desarrollo de una tienda Shopify para una marca de ropa de artes marciales. Personalización con Liquid, CSS y JavaScript, y mejoras de navegación responsive.",
     },
   },
   brisol: {
-    role: { en: "WordPress recovery and security", es: "Recuperación y seguridad web" },
+    role: { en: "WordPress design and technical support", es: "Diseño y soporte técnico en WordPress" },
     blurb: {
-      en: "WordPress maintenance and technical support, covering website recovery, security improvements, database troubleshooting, and contact form integration.",
-      es: "Mantenimiento y soporte técnico en WordPress, incluyendo recuperación del sitio, mejoras de seguridad, resolución de problemas en la base de datos e integración de formularios de contacto.",
+      en: "Website design and technical support for a solar energy company using WordPress. Redesigned pages and integrated forms, alongside website recovery, database troubleshooting and security improvements.",
+      es: "Diseño y soporte técnico del sitio WordPress de una empresa de energía solar. Rediseño de páginas e integración de formularios, además de recuperación del sitio, resolución de incidencias en la base de datos y mejoras de seguridad.",
     },
   },
   ecolution: {
-    role: { en: "Corporate website redesign", es: "Rediseño web corporativo" },
+    role: { en: "Web design and development", es: "Diseño y desarrollo web" },
     blurb: {
-      en: "Redesigned and restructured a corporate WordPress website for an Australian solar energy company, focusing on page design and content organization.",
-      es: "Rediseño y reestructuración del sitio web corporativo de una empresa australiana de energía solar, con énfasis en diseño de páginas y organización de contenidos.",
+      en: "Designed and developed a website for an Australian solar energy company using WordPress and Elementor, covering navigation structure, page design and content organization.",
+      es: "Diseño y desarrollo del sitio web de una empresa australiana de energía solar con WordPress y Elementor, incluyendo la estructura de navegación, el diseño de páginas y la organización de contenidos.",
     },
   },
 };

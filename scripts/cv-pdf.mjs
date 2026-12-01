@@ -1,6 +1,6 @@
-// Prints both CV layouts in English and Spanish from the shared React content.
+// Prints the published ATS CVs by default; editorial output is opt-in.
 // All files are generated and checked before any public PDF is replaced.
-// Usage: node scripts/cv-pdf.mjs [--ats-only] [--png <directory>]
+// Usage: node scripts/cv-pdf.mjs [--editorial] [--png <directory>]
 
 import fs from "node:fs";
 import os from "node:os";
@@ -40,7 +40,7 @@ const jobs = [
   { lang: "es", layout: "editorial", component: CvSheet, file: "Flavio-Manyari-CV-ES.pdf" },
   { lang: "en", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV-ATS.pdf" },
   { lang: "es", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV-ATS-ES.pdf" },
-].filter((job) => !args.includes("--ats-only") || job.layout === "ats");
+].filter((job) => job.layout === "ats" || (args.includes("--editorial") && !args.includes("--ats-only")));
 const MARGIN_MM = 11;
 const PRINT_WIDTH = Math.floor((210 - 2 * MARGIN_MM) * 96 / 25.4);
 const PRINT_HEIGHT = Math.floor((297 - 2 * MARGIN_MM) * 96 / 25.4);

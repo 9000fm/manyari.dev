@@ -71,22 +71,7 @@ export function getCvAtsData(lang: CvLang) {
     return { ...skill, items };
   });
 
-  const work = data.work.map((project) => project.slug === "digeart" ? {
-    ...project,
-    // Approximate scale previously reported by the author, not a live usage metric.
-    blurb: es
-      ? "Desarrollo de una plataforma de descubrimiento musical con Next.js, Supabase y la API de YouTube. Catálogo automatizado de más de 150 canales, con unos 1400 elementos procesados al día. Reproductor y playlists de usuarios."
-      : "Developed a music discovery platform with Next.js, Supabase and the YouTube API, automating catalog updates across 150+ channels and processing approximately 1,400 items daily. Implemented an integrated player and user-created playlists.",
-  } : es ? {
-    ...project,
-    blurb: ({
-      tonydecay: "Diseño de identidad visual y desarrollo de tienda online de un artista con 15 impresiones artísticas, integración de pagos y panel personalizado para gestionar ventas y envíos.",
-      civiclick: "Diseño responsive de landing page y prototipado frontend para una plataforma SaaS de participación ciudadana, con HTML, CSS y JavaScript para Design In DC.",
-      silverback: "Diseño y desarrollo de tienda Shopify para una marca de ropa de artes marciales, con secciones personalizadas y navegación responsive.",
-      brisol: "Recuperación y mantenimiento de WordPress, mejoras de seguridad, resolución de incidencias en bases de datos e integración de formularios de contacto.",
-      ecolution: "Rediseño del sitio corporativo WordPress de una empresa australiana de energía solar, con reestructuración de páginas y contenidos.",
-    } as Record<string, string>)[project.slug] ?? project.blurb,
-  } : project);
+  const work = data.work;
 
   return {
     ...data,

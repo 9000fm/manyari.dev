@@ -36,19 +36,19 @@ export const PROJECTS_ES: BySlug<{ role: string; blurb: string; plateCap: string
   tonydecay: {
     role: "E-commerce e identidad visual",
     blurb:
-      "Diseño y desarrollo de la identidad visual y tienda online del artista, con integración de pagos y un panel de administración personalizado para gestionar ventas y envíos.",
+      "Identidad visual y tienda online desarrolladas para un artista. El proyecto incluye una colección de 15 impresiones artísticas, pagos con PayPal y un panel para gestionar pedidos y envíos.",
     plateCap: "Página de presentación de Foundation Series, una colección de ilustraciones impresas.",
   },
   silverback: {
     role: "E-commerce en Shopify",
     blurb:
-      "Diseño y desarrollo e-commerce para una marca de ropa de artes marciales, con secciones personalizadas en Shopify y navegación responsive.",
+      "Diseño y personalización de una tienda Shopify para una marca de ropa de artes marciales, con secciones personalizadas y navegación responsive.",
     plateCap: "Tienda en Shopify de una marca de ropa de artes marciales.",
   },
   superself: {
     role: "Sello discográfico independiente: identidad visual, sitio web y catálogo",
     blurb:
-      "Sitio y marca para mi sello de música electrónica. Una identidad digital inspirada en la estética de internet temprano, con visuales generativos, catálogo de lanzamientos y merchandising. Diseñado y desarrollado de principio a fin, en tres idiomas.",
+      "Identidad y sitio web de mi sello de música electrónica, con catálogo de lanzamientos, reproductor integrado e interfaz en tres idiomas. Diseño y desarrollo propios.",
     plateCap: "Portada del sello independiente de música electrónica.",
   },
   digeart: {
@@ -60,22 +60,20 @@ export const PROJECTS_ES: BySlug<{ role: string; blurb: string; plateCap: string
 
   civiclick: {
     role: "Prototipado frontend",
-    blurb: "Diseño de landing page y prototipado frontend para una plataforma SaaS de participación ciudadana. Desarrollado con HTML, CSS y JavaScript para Design In DC.",
+    blurb: "Diseño responsive y desarrollo de un prototipo frontend para una plataforma SaaS de participación ciudadana, con HTML, CSS y JavaScript para Design In DC.",
     plateCap: "Prototipo de la página de inicio de la plataforma de participación ciudadana.",
   },
   brisol: {
-    role: "Recuperación y seguridad web",
-    blurb: "Mantenimiento y soporte técnico en WordPress, incluyendo recuperación del sitio, mejoras de seguridad, resolución de problemas en la base de datos e integración de formularios de contacto.",
+    role: "Diseño y soporte técnico en WordPress",
+    blurb: "Diseño y soporte técnico del sitio WordPress de una empresa de energía solar. Rediseño de páginas e integración de formularios, además de recuperación del sitio, resolución de incidencias en la base de datos y mejoras de seguridad.",
     plateCap: "Servicios de instalación solar y formulario de consultas para clientes.",
   },
   ecolution: {
-    role: "Rediseño web corporativo",
-    blurb: "Rediseño y reestructuración del sitio web corporativo de una empresa australiana de energía solar, con énfasis en diseño de páginas y organización de contenidos.",
+    role: "Diseño y desarrollo web",
+    blurb: "Diseño y desarrollo del sitio web de una empresa australiana de energía solar con WordPress y Elementor, incluyendo la estructura de navegación, el diseño de páginas y la organización de contenidos.",
     plateCap: "Portada rediseñada de una empresa australiana de energía solar.",
   },
 };
-
-export const CV_PROJECTS_ES = PROJECTS_ES;
 
 /** Experience, keyed by company + period to match the React key used in Sections(). */
 export const EXPERIENCE_ES: Record<string, { title: string; location: string; period: string; blurb: string; company?: string }> = {
@@ -93,18 +91,6 @@ export const EXPERIENCE_ES: Record<string, { title: string; location: string; pe
     location: "",
     period: "2025 - 2026",
     blurb: "Diseño web y prototipado para clientes de la agencia, incluyendo UI, diseño responsive y entrega de proyectos al equipo de desarrollo.",
-  },
-};
-
-/** Education, keyed by school. */
-export const EDUCATION_ES: Record<string, { title: string; detail: string }> = {
-  "Skillnest (ex Coding Dojo Latam)": {
-    title: "Desarrollador Full Stack Python",
-    detail: "Certificado. HTML, CSS, JavaScript, Python, Flask, Django, MySQL.",
-  },
-  "Universidad Peruana de Ciencias Aplicadas (UPC)": {
-    title: "Estudios universitarios - Ingeniería y Producción Musical",
-    detail: "",
   },
 };
 

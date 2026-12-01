@@ -49,7 +49,8 @@ AGENTS.md
 NEXT_STEPS.md
 FABLE5-image-trail-brief.md
 
-# temporary CV print route, created and removed by scripts/cv-pdf.mjs
+# Local review routes, never published
+src/app/lab/
 src/app/cv/
 
 # Playwright

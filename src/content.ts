@@ -56,7 +56,7 @@ export const PROJECTS: Project[] = [
     role: "E-commerce and visual identity",
     url: "https://tonydecay.com",
     tag: "client",
-    blurb: "Designed and developed the artist's visual identity and online store, including payment integration and a custom dashboard for managing sales and shipments.",
+    blurb: "Visual identity and online store developed for an artist. The project includes a collection of 15 art prints, PayPal payments and a dashboard for managing orders and shipments.",
     technologies: ["Next.js", "TypeScript", "Supabase", "PayPal"],
     plate: "/plates/tonydecay.png",
     plateAlt: "The Foundation Series shop page of tonydecay.com, showing the grid of fifteen art prints beside the collection heading.",
@@ -86,7 +86,7 @@ export const PROJECTS: Project[] = [
     role: "Shopify e-commerce",
     url: "https://silverbackstripes.com",
     tag: "client",
-    blurb: "E-commerce design and development for a martial arts apparel brand, with custom Shopify layouts and responsive navigation.",
+    blurb: "Shopify storefront design and customization for a martial arts apparel brand, with custom sections and responsive navigation.",
     technologies: ["Shopify", "Liquid", "CSS", "JavaScript"],
     plate: "/plates/silverback.png",
     plateAlt: "The silverbackstripes.com homepage hero, with the headline Earn Your Stripes over a photograph of a grappling session.",
@@ -101,7 +101,7 @@ export const PROJECTS: Project[] = [
     tag: "client",
     url: "https://civiclick.com",
     role: "Frontend prototyping",
-    blurb: "Responsive landing page design and frontend prototyping for a civic engagement SaaS platform. Developed in HTML, CSS, and JavaScript for Design In DC.",
+    blurb: "Responsive design and frontend prototype development for a civic engagement SaaS platform, using HTML, CSS and JavaScript for Design In DC.",
     technologies: ["HTML","CSS","JavaScript"],
     plate: "/plates/civiclick.png",
     plateAlt: "The CiviClick landing page prototype, with its headline and a circular composition of the US Capitol and product screens.",
@@ -115,8 +115,8 @@ export const PROJECTS: Project[] = [
     year: 2026,
     tag: "client",
     url: "https://brisol.pe",
-    role: "WordPress recovery and security",
-    blurb: "WordPress maintenance and technical support, covering website recovery, security improvements, database troubleshooting, and contact form integration.",
+    role: "WordPress design and technical support",
+    blurb: "Website design and technical support for a solar energy company using WordPress. Redesigned pages and integrated forms, alongside website recovery, database troubleshooting and security improvements.",
     technologies: ["WordPress","cPanel"],
     plate: "/plates/brisol.png",
     plateAlt: "The Brisol homepage, with a solar installation headline and an inquiry form.",
@@ -130,8 +130,8 @@ export const PROJECTS: Project[] = [
     year: 2025,
     tag: "client",
     url: "https://ecolutionsolar.com.au",
-    role: "Corporate website redesign",
-    blurb: "Redesigned and restructured a corporate WordPress website for an Australian solar energy company, focusing on page design and content organization.",
+    role: "Web design and development",
+    blurb: "Designed and developed a website for an Australian solar energy company using WordPress and Elementor, covering navigation structure, page design and content organization.",
     technologies: ["WordPress","Elementor"],
     plate: "/plates/ecolution.png",
     plateAlt: "The Ecolution Industries homepage, showing solar panels and an estimate request form.",
@@ -146,7 +146,7 @@ export const PROJECTS: Project[] = [
     role: "Independent record label: identity, website, and catalog",
     url: "https://superself.online",
     tag: "self",
-    blurb: "Site and brand for my electronic music label. A digital identity inspired by the aesthetics of the early internet, with generative visuals, a release catalog, and merchandise. Designed and developed end to end, in three languages.",
+    blurb: "Identity and website for my electronic music label, with a release catalog, an integrated player and an interface in three languages. Independently designed and developed.",
     technologies: ["Next.js", "TypeScript", "Supabase", "Redis"],
     plate: "/plates/superself.png",
     plateAlt: "The superself.online interface, a white wireframe corridor drawn in one-point perspective on black, with a text menu at the top left.",
@@ -155,17 +155,6 @@ export const PROJECTS: Project[] = [
     plateH: 275,
   },
 ];
-
-// The website shows all projects; the CV keeps its approved six-project selection.
-const CV_PROJECT_SLUGS = ["tonydecay", "digeart", "silverback", "civiclick", "brisol", "ecolution"];
-
-export type CvProject = Pick<Project, "slug" | "title" | "url" | "role" | "blurb"> & { context?: string };
-const CV_CONTEXT: Record<string, string> = {
-  civiclick: "2026",
-  brisol: "brisol.pe · 2026",
-  ecolution: "Australia · 2025",
-};
-export const CV_PROJECTS: CvProject[] = PROJECTS.filter((p) => CV_PROJECT_SLUGS.includes(p.slug)).map((p) => ({ ...p, context: CV_CONTEXT[p.slug] }));
 
 export type Job = {
   title: string;
@@ -210,33 +199,6 @@ export const SKILLS: SkillGroup[] = CV_SKILLS.map((group) => ({
   label: group.label,
   items: group.items.split(", "),
 }));
-
-// He did not finish either UPC career (Industrial Engineering to 6th cycle,
-// Music Production to 8th), so no degree is claimed - framed as "studies".
-// The Skillnest bootcamp is the one completed, certified credential -> first.
-export const EDUCATION = [
-  {
-    title: "Full Stack Python Developer",
-    school: "Skillnest (ex Coding Dojo Latam)",
-    period: "2023",
-    detail: "Certified. HTML, CSS, JavaScript, Python, Flask, Django, MySQL.",
-  },
-  {
-    title: "University studies - Engineering & Music Production",
-    school: "Universidad Peruana de Ciencias Aplicadas (UPC)",
-    period: "2018 - 2023",
-    detail: "",
-  },
-] as const;
-
-export const SERVICES = [
-  "Website Design & Build",
-  "Online Stores & E-commerce",
-  "Web Apps & Custom Features",
-  "Brand & Visual Identity",
-  "Content-managed Sites (CMS)",
-  "SEO & Performance",
-] as const;
 
 export const LANGUAGES = [
   { lang: "Spanish", level: "Native" },
