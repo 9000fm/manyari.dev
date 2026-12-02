@@ -429,7 +429,6 @@ export function Sections(): ReactElement {
 
       <section id="contact">
         <h2 data-es={UI_ES.contact}>Contact</h2>
-        <p className="brutContactLead" data-es={UI_ES.contactLead}>Available for independent projects and remote positions.</p>
         <dl className="brutContactDirectory">
           <div className="contactAction contactMailRow">
             <dt data-es={UI_ES.email}>Email</dt>

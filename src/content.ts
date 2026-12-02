@@ -25,7 +25,7 @@ export const ME = {
 } as const;
 
 export const BANNER = {
-  lead: "Currently available for freelance and remote work.",
+  lead: "Available for remote work and new projects.",
   contact: "Contact →",
 } as const;
 

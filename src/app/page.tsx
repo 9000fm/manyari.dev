@@ -42,7 +42,7 @@ export default function BrutalistSidebar() {
               <div className="identSphere"><WireSphere size={200} /></div>
               <h1 className="identName"><span>Flavio</span>{" "}<span>Manyari</span></h1>
               <p className="identRole" data-es={ME_ES.role}>{ME.role}</p>
-              <p className="sideAvailable"><span data-es="Actualmente disponible">Available for work</span></p>
+              <p className="sideAvailable"><span data-es="Disponible">Available</span></p>
               <div className="identContact">
                 <a className="identMail" href={`mailto:${ME.email}`}>{ME.email}</a><CvLink compact />
               </div>
@@ -68,13 +68,13 @@ export default function BrutalistSidebar() {
               </div>
             </details>
             <div className="sideExtra">
-              <details className="sideNote" id="wikiNote" open suppressHydrationWarning>
+              <details className="sideNote" id="wikiNote" suppressHydrationWarning>
                 <summary><h2><span className="noteIcon" aria-hidden="true">i</span><span data-es="Nota">Note</span></h2></summary>
                 <p data-es="Inspirado en la época dorada de internet.">Inspired by the golden era of the internet.</p>
               </details>
               <p className="sideColophon" data-es={`${UI_ES.colophon} ${UPDATED_ES}.`}>This page was last edited {UPDATED}.</p>
             </div>
-            <script dangerouslySetInnerHTML={{__html:'try{document.getElementById("wikiToc").open=matchMedia("(min-width:900px)").matches;document.getElementById("wikiNote").open=!matchMedia("(min-width:900px) and (max-height:654px)").matches}catch(e){}'}} />
+            <script dangerouslySetInnerHTML={{__html:'try{document.getElementById("wikiToc").open=matchMedia("(min-width:900px)").matches}catch(e){}'}} />
           </aside>
           <div className="mainColumn">
             <WelcomeBanner />

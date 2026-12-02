@@ -159,14 +159,13 @@ export const UI_ES = {
   languages: "Idiomas", // CV heading
 
   // contact
-  contactLead: "Disponible para proyectos independientes y puestos de trabajo remoto.",
   contactElsewhere: "Otros canales",
   contactResume: "Currículum",
   contactLocation: "Ubicación e idiomas",
   contactBased: "Lima, Perú · Español e inglés",
 
   // welcome banner
-  bannerLead: "Actualmente disponible para trabajo freelance y remoto.",
+  bannerLead: "Disponible para trabajo remoto y nuevos proyectos.",
   bannerContact: "Contacto →",
   dismiss: "Cerrar aviso",
 

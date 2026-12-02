@@ -26,17 +26,12 @@ export default function MobileNav() {
   const es = useLang() === "es";
 
   useEffect(() => {
-    // Native details keep manual toggles; only reset when their responsive mode changes.
+    // Contents keep manual toggles; only reset when their responsive mode changes.
     const desktopMedia = window.matchMedia("(min-width:900px)");
-    const shortMedia = window.matchMedia("(min-width:900px) and (max-height:654px)");
     const toc = document.querySelector<HTMLDetailsElement>("#wikiToc");
-    const note = document.querySelector<HTMLDetailsElement>("#wikiNote");
     const syncToc = () => { if (toc) toc.open = desktopMedia.matches; };
-    const syncNote = () => { if (note) note.open = !shortMedia.matches; };
     syncToc();
-    syncNote();
     desktopMedia.addEventListener("change", syncToc);
-    shortMedia.addEventListener("change", syncNote);
 
     let raf = 0;
     let lastActive = "";
@@ -74,7 +69,6 @@ export default function MobileNav() {
     document.addEventListener("langchange", onScroll);
     return () => {
       desktopMedia.removeEventListener("change", syncToc);
-      shortMedia.removeEventListener("change", syncNote);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       document.removeEventListener("langchange", onScroll);
