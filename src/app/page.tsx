@@ -70,7 +70,7 @@ export default function BrutalistSidebar() {
             <div className="sideExtra">
               <details className="sideNote" id="wikiNote" open suppressHydrationWarning>
                 <summary><h2><span className="noteIcon" aria-hidden="true">i</span><span data-es="Nota">Note</span></h2></summary>
-                <p data-es="Una web inspirada en los inicios de internet. Gracias por tomarte el tiempo de revisar mi trabajo.">A personal site inspired by the early days of the web. Thanks for taking the time to explore my work.</p>
+                <p data-es="Inspirado en la época dorada de internet.">Inspired by the golden era of the internet.</p>
               </details>
               <p className="sideColophon" data-es={`${UI_ES.colophon} ${UPDATED_ES}.`}>This page was last edited {UPDATED}.</p>
             </div>
