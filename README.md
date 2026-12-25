@@ -33,8 +33,8 @@ node scripts/cv-pdf.mjs
 
 Generates the published English and Spanish ATS PDFs in `public/` from the React CV components. The script renders locally without a running Next.js server and checks that each PDF fits one A4 page before replacing files. It requires the Playwright Chromium installation (`npx playwright-core install chromium`), or `CV_CHROMIUM_PATH` pointing to a compatible installed browser.
 
-- English: `Flavio-Manyari-CV-ATS.pdf`
-- Spanish: `Flavio-Manyari-CV-ATS-ES.pdf`
+- English: `Flavio-Manyari-CV.pdf`
+- Spanish: `Flavio-Manyari-CV-ES.pdf`
 - `--editorial` also generates the optional two-column layouts for local review.
 - `--png <directory>` writes review images outside the public asset directory.
 

@@ -15,7 +15,7 @@ const UPDATED = NOW.toLocaleDateString("en-GB", { month: "long", year: "numeric"
 const UPDATED_ES = NOW.toLocaleDateString("es-ES", { month: "long", year: "numeric" });
 
 function CvLink({ compact = false }: { compact?: boolean }) {
-  return <a className={compact ? "mobileCv" : "sideCv"} href="/Flavio-Manyari-CV-ATS.pdf" data-es-href="/Flavio-Manyari-CV-ATS-ES.pdf" target={compact ? undefined : "_blank"} rel="noopener noreferrer" download={compact || undefined}>
+  return <a className={compact ? "mobileCv" : "sideCv"} href="/Flavio-Manyari-CV.pdf" data-es-href="/Flavio-Manyari-CV-ES.pdf" target={compact ? undefined : "_blank"} rel="noopener noreferrer" download={compact || undefined}>
     <span data-es={compact ? "CV (PDF)" : "Ver CV (PDF) ↗"}>{compact ? "CV (PDF)" : "View CV (PDF) ↗"}</span>
     {compact && <svg className="cvDownloadIcon" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="square" strokeLinejoin="miter" aria-hidden="true" focusable="false"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 11v3h10v-3"/></svg>}
   </a>;

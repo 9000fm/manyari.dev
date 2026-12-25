@@ -36,10 +36,10 @@ for (const ext of [".ts", ".tsx"]) {
 const CvSheet = require(path.join(ROOT, "src/app/_cv/CvSheet.tsx")).default;
 const CvSingleColumn = require(path.join(ROOT, "src/app/_cv/CvSingleColumn.tsx")).default;
 const jobs = [
-  { lang: "en", layout: "editorial", component: CvSheet, file: "Flavio-Manyari-CV.pdf" },
-  { lang: "es", layout: "editorial", component: CvSheet, file: "Flavio-Manyari-CV-ES.pdf" },
-  { lang: "en", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV-ATS.pdf" },
-  { lang: "es", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV-ATS-ES.pdf" },
+  { lang: "en", layout: "editorial", component: CvSheet, file: "Flavio-Manyari-CV-Editorial.pdf" },
+  { lang: "es", layout: "editorial", component: CvSheet, file: "Flavio-Manyari-CV-Editorial-ES.pdf" },
+  { lang: "en", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV.pdf" },
+  { lang: "es", layout: "ats", component: CvSingleColumn, file: "Flavio-Manyari-CV-ES.pdf" },
 ].filter((job) => job.layout === "ats" || (args.includes("--editorial") && !args.includes("--ats-only")));
 const MARGIN_MM = 11;
 const PRINT_WIDTH = Math.floor((210 - 2 * MARGIN_MM) * 96 / 25.4);
@@ -48,7 +48,7 @@ const margin = `${MARGIN_MM}mm`;
 const pageCount = (pdf) => (fs.readFileSync(pdf).toString("latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
 const html = (job) => {
   const body = renderToStaticMarkup(React.createElement(job.component, { lang: job.lang }));
-  const title = `Flavio Manyari - CV ${job.layout === "ats" ? "ATS" : "Editorial"} - ${job.lang.toUpperCase()}`;
+  const title = `Flavio Manyari - CV${job.layout === "editorial" ? " Editorial" : ""} - ${job.lang.toUpperCase()}`;
   return `<!doctype html><html lang="${job.lang}"><head><meta charset="utf-8"><title>${title}</title><style>${preflight}\n*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}body{-webkit-font-smoothing:antialiased}</style></head><body>${body}</body></html>`;
 };
 

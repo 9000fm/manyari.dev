@@ -442,7 +442,7 @@ export function Sections(): ReactElement {
           </div>
           <div className="contactAction contactCvRow">
             <dt data-es="CV">CV</dt>
-            <dd><a href="/Flavio-Manyari-CV-ATS.pdf" data-es-href="/Flavio-Manyari-CV-ATS-ES.pdf" target="_blank" rel="noopener noreferrer"><svg className="contactOnlyIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5"/></svg><span data-es="Ver CV (PDF)">View CV (PDF)</span><span className="contactDesktopArrow" aria-hidden="true"> ↗</span></a></dd>
+            <dd><a href="/Flavio-Manyari-CV.pdf" data-es-href="/Flavio-Manyari-CV-ES.pdf" target="_blank" rel="noopener noreferrer"><svg className="contactOnlyIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5"/></svg><span data-es="Ver CV (PDF)">View CV (PDF)</span><span className="contactDesktopArrow" aria-hidden="true"> ↗</span></a></dd>
           </div>
           <div className="contactMetaStart">
             <dt data-es="Ubicación">Location</dt>
